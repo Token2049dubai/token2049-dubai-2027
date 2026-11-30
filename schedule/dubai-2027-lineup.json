@@ -1,0 +1,17 @@
+{
+  "event": "TOKEN2049 Dubai 2027",
+  "dates": ["2027-04-21", "2027-04-22"],
+  "venue": "Madinat Jumeirah, Dubai",
+  "sessions": [
+    {
+      "id": "dxb27-001",
+      "date": "2027-04-21",
+      "time": "09:30 GST",
+      "stage": "OKX Main Stage",
+      "title": "MENA's Rise as a Global Digital Asset Hub",
+      "speakers": [
+        { "name": "Tariq Al-Mansoor", "role": "Managing Partner", "company": "Gulf Ventures" }
+      ]
+    }
+  ]
+}
